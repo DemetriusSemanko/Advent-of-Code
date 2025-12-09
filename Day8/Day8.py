@@ -2,7 +2,7 @@ import math
 
 def main():
     lines = []
-    with open("input.txt") as f:
+    with open("test_input.txt") as f:
         for line in f:
             lines.append(line.strip())
     print("Part 1 answer: " + part1(lines.copy()))
