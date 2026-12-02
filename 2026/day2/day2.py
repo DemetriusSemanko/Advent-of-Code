@@ -1,3 +1,6 @@
+from collections import Counter
+
+
 def main():
     lines = open("input.txt").read().splitlines()
 
@@ -35,8 +38,19 @@ def part1(lines):
 
 
 def part2(lines):
-    acc = 0
-    return str(acc)
+    colors = Counter(lines[0])
+    reint = ""
+
+    # r -> v -> b -> g -> y -> o
+
+    reint += "r" * colors["r"]
+    reint += "v" * colors["v"]
+    reint += "b" * colors["b"]
+    reint += "g" * colors["g"]
+    reint += "y" * colors["y"]
+    reint += "o" * colors["o"]
+
+    return str(part1([reint]))
 
 
 if __name__ == "__main__":
